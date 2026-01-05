@@ -15,11 +15,13 @@ module.exports = {
         "pastel-blue-shadow": "#B5EBF9",
         "pastel-green": "#E7FFEA",
         "pastel-green-shadow": "#BAF5C0",
+        "pastel-darkgreen-shadow": "#80ab7b",
         "pastel-yellow": "#FFFCD3",
         "pastel-yellow-shadow": "#FBF79F",
         "pastel-pink": "#FFF6F6",
         "pastel-hot-pink": "#E380FF",
         "pastel-gray": "#343434",
+        "pastel-gray-shadow": "#6b6e6a",
       },
       container: {
         center: true,
