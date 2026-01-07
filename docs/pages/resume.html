@@ -80,18 +80,29 @@
       </h1>
       <div>
         <p class="text-lg font-medium">Front-end Developer | Student</p>
-        <p>Tucson, Arizona</p>
+        <div class="flex flex-col md:flex-row md:justify-between items-start">
+          <p>Tucson, Arizona</p>
+          <div class="flex gap-3">
+            <a href="mailto:virgilejones@gmail.com" aria-label="Email">
+              <i
+                class="fa-regular fa-envelope fa-md text-gray-500 hover:text-pastel-hot-pink transition cursor-pointer"></i>
+            </a><a href="https://linkedin.com/in/virgilejones" target="_blank" rel="noopener noreferrer"
+              aria-label="Linkedin profile">
+              <i
+                class="fa-brands fa-linkedin-in fa-md text-gray-500 hover:text-pastel-hot-pink transition cursor-pointer"></i>
+            </a>
+            <a href="https://github.com/vejtheguy" target="_blank" rel="noopener noreferrer"
+              aria-label="GitHub profile">
+              <i
+                class="fa-brands fa-github fa-md text-gray-500 hover:text-pastel-hot-pink transition cursor-pointer"></i>
+            </a>
+          </div>
+        </div>
       </div>
       <p class="mt-4">
-        As a front-end developer and current computer science student, I am
-        continuously expanding my programming knowledge and skills. I am
-        well-versed in HTML, CSS (including TailwindCSS), and JavaScript
-        (including frameworks like SolidJS and React). I'm committed to
-        staying up-to-date with the latest trends and continuously enhancing
-        my skills to deliver user-friendly applications. As I pursue my
-        degree, I am eager to apply my academic learnings to real-world
-        projects and make meaningful contributions to the field of
-        programming.
+        I'm a Computer Science student at Arizona State University with hands-on experience building modern web
+        interfaces using HTML, CSS, JavaScript, TypeScript, React, and SolidJS. I enjoy creating clean, efficient UI
+        components and bringing ideas to life through interactive experiences.
       </p>
     </section>
     <!-- Employment history -->
@@ -213,18 +224,15 @@
       <!-- Arizona State University -->
       <section class="flex flex-col">
         <h3 class="font-medium text-xl">
-          Bachelor of Science in Graphic Information Technology
+          Bachelor of Science, Computer Science
         </h3>
         <div class="flex justify-between flex-col md:flex-row">
           <p>Arizona State University</p>
           <p>Current - 2027</p>
         </div>
         <p class="mt-3">
-          Currently pursuing a Bachelor of Science in Graphic Information Technology with a specialization in Full-Stack
-          Web
-          Development. The program emphasizes front-end and back-end development, database management, user experience
-          design, and
-          responsive web technologies.
+          Currently pursuing a Bachelor of Science in Computer Science, completing required coursework in programming
+          fundamentals, object-oriented design, and data structures.
         </p>
       </section>
       <span class="h-[1px] bg-gray-400 opacity-30"></span>
@@ -247,47 +255,59 @@
         Skills
       </h2>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <!-- Programming languages -->
-        <section class="flex flex-col">
-          <h3 class="font-medium text-xl">Programming Languages</h3>
-          <ul class="flex flex-col mt-2 gap-2 md:pl-4">
-            <li>TypeScript</li>
-            <li>Javascript</li>
-          </ul>
-        </section>
         <!-- Front-End Frameworks/Libraries -->
         <section
           class="flex flex-col border-t-[1px] border-solid border-gray-400 border-opacity-30 pt-8 md:border-hidden md:pt-0">
-          <h3 class="font-medium text-xl">Front-End Frameworks/Libraries</h3>
-          <ul class="flex flex-col mt-2 gap-2 md:pl-4">
-            <li>SolidJS</li>
-            <li>React.js</li>
-          </ul>
-        </section>
-        <!-- Web Technologies -->
-        <section class="flex flex-col border-t-[1px] border-solid border-gray-400 border-opacity-30 pt-6 md:pt-8">
-          <h3 class="font-medium text-xl">Web Technologies</h3>
+          <h3 class="font-medium text-xl">Front-End</h3>
           <ul class="flex flex-col mt-2 gap-2 md:pl-4">
             <li>HTML</li>
             <li>CSS</li>
             <li>SASS/SCSS</li>
             <li>Tailwind CSS</li>
+            <li>Bootstrap</li>
+            <li>SolidJS</li>
+            <li>React.js</li>
+            <li>Svelte</li>
           </ul>
         </section>
-        <!-- Design Tools -->
-        <section class="flex flex-col border-t-[1px] border-solid border-gray-400 border-opacity-30 pt-6 md:pt-8">
-          <h3 class="font-medium text-xl">Design Tools</h3>
+        <!-- Tools/Database/OS Technologies -->
+        <section class="flex flex-col">
+          <h3 class="font-medium text-xl">Tools, Technologies, and OS</h3>
           <ul class="flex flex-col mt-2 gap-2 md:pl-4">
-            <li>Figma</li>
+            <li>Node.js</li>
+            <li>Express.js</li>
+            <li>EJS</li>
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>Windows</li>
+            <li>macOS</li>
+          </ul>
+        </section>
+        <!-- Programming languages -->
+        <section class="flex flex-col border-t-[1px] border-solid border-gray-400 border-opacity-30 pt-6 md:pt-8">
+          <h3 class="font-medium text-xl">Programming Languages</h3>
+          <ul class="flex flex-col mt-2 gap-2 md:pl-4">
+            <li>Javascript</li>
+            <li>TypeScript</li>
+            <li>Java</li>
+          </ul>
+        </section>
+        <!-- Design/Modeling Tools -->
+        <section class="flex flex-col border-t-[1px] border-solid border-gray-400 border-opacity-30 pt-6 md:pt-8">
+          <h3 class="font-medium text-xl">Design & Modeling Tools</h3>
+          <ul class="flex flex-col mt-2 gap-2 md:pl-4">
             <li>Canva</li>
+            <li>Blender</li>
             <li>Photoshop</li>
+            <li>Figma</li>
+            <li>Tinkercad</li>
           </ul>
         </section>
       </div>
     </section>
   </main>
   <!-- Footer -->
-  <footer class="mt-32 mb-52 container" x-data="{ year: new Date().getFullYear() }">
+  <footer class="mt-20 mb-52 container" x-data="{ year: new Date().getFullYear() }">
     <span class="w-full block h-[1px] bg-gray-400"></span>
     <div class="flex flex-col lg:flex-row justify-between items-center gap-8 mt-8 lg:mt-4">
       <div>
@@ -297,24 +317,27 @@
         <p class="text-lg font-light">All rights reserved</p>
       </div>
       <div class="flex gap-3">
-        <a href="https://github.com/vejtheguy" target="_blank">
+        <a href="https://github.com/vejtheguy" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
           <i class="fa-brands fa-github fa-2xl text-gray-500 hover:text-pastel-hot-pink transition cursor-pointer"></i>
         </a>
-        <a href="https://codepen.io/vejtheguy" target="_blank"><i
+        <a href="https://codepen.io/vejtheguy" target="_blank" rel="noopener noreferrer" aria-label="Codepen profile"><i
             class="fa-brands fa-codepen fa-2xl text-gray-500 hover:text-pastel-hot-pink transition cursor-pointer"></i></a>
-        <a href="https://linkedin.com/in/virgilejones" target="_blank">
+        <a href="https://linkedin.com/in/virgilejones" target="_blank" rel="noopener noreferrer"
+          aria-label="Linkedin profile">
           <i
             class="fa-brands fa-linkedin-in fa-2xl text-gray-500 hover:text-pastel-hot-pink transition cursor-pointer"></i>
         </a>
-        <a href="mailto:vejtheguy48@gmail.com" target="_blank">
+        <a href="mailto:virgilejones@gmail.com" aria-label="Email">
           <i
             class="fa-regular fa-envelope fa-2xl text-gray-500 hover:text-pastel-hot-pink transition cursor-pointer"></i>
         </a>
-        <a href="https://twitter.com/aworthlessgamer" target="_blank">
+        <a href="https://twitter.com/aworthlessgamer" target="_blank" rel="noopener noreferrer"
+          aria-label="Twitter profile">
           <i
             class="fa-brands fa-x-twitter fa-2xl text-gray-500 hover:text-pastel-hot-pink transition cursor-pointer"></i>
         </a>
-        <a href="https://instagram.com/vejtheguy" target="_blank">
+        <a href="https://instagram.com/vejtheguy" target="_blank" rel="noopener noreferrer"
+          aria-label="Instagram profile">
           <i
             class="fa-brands fa-instagram fa-2xl text-gray-500 hover:text-pastel-hot-pink transition cursor-pointer"></i>
         </a>
